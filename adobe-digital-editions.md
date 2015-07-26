@@ -76,4 +76,4 @@ Extra instructions:
   try uninstall them by using wincfg.
 ```
 
-Após a mensagem "OK, {FULANO}! Continuing..." você é apresentando ao _wizard_ de remoção do software. Conclua-o para uma desinstalação bem sucedida.
+Após a mensagem "**OK, {FULANO}! Continuing...**" você é apresentando ao _wizard_ de remoção do software. Conclua-o para uma desinstalação bem sucedida.
