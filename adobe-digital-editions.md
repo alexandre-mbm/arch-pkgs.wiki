@@ -30,9 +30,13 @@ Nos instantes seguintes, o _wizard_ do instalador deverá ser satisfeito como se
 
 ![3 Tela de confirmação das opções a serem instaladas](img/adobe-digital-editions/02-options.png)
 
-Uma quarta tela apresentará o botão "Fechar".
+![4 Tela de progresso com o botão "Fechar"](img/adobe-digital-editions/04-progress.png)
 
 O **Adobe Digital Editions 4.0** recém instalado será executado. Ao mesmo tempo, muita informação textual mostrada no Console. Após um teste breve, você deverá fechar o programa para que o instalação seja finalizada.
+
+![5 Tela do Adobe Digital Editions 4.0 executado pela primeira vez](img/adobe-digital-editions/05-test.png)
+
+É provável que, diferentemente do que é visto acima, você só tenha um livro, o de demonstração.
 
 # Remover
 
